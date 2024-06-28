@@ -1,4 +1,9 @@
 Welcome to the songxiaofeng1981 wiki!
+
+[Project Guidelines](./Project-Guidelines)
+
+
+
 ![24年何不食肉糜_2_哈哈怪～_来自小红书网页版](https://github.com/songxiaofeng1981/note/assets/2377148/595bc50b-0558-4790-831c-eb5abb0ec886)
 ![24年何不食肉糜_1_哈哈怪～_来自小红书网页版](https://github.com/songxiaofeng1981/note/assets/2377148/c4abdeb4-2bc7-4471-a545-c1250828f7e3)
 ![美团王兴：太多人关注边界，而不关注核心_8_Day1阅览室_来自小红书网页版](https://github.com/songxiaofeng1981/note/assets/2377148/c64917be-b8ca-4671-a372-90503c09e945)
